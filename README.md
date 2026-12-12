@@ -7,6 +7,15 @@ With over 30 years of experience managing large-scale critical infrastructure, f
 
 Today, I focus on building **AI Agents and Data Pipelines** that help infrastructure-heavy industries (Telecom, Energy, Utilities, Data Centers) automate fault triage, optimize preventive maintenance, and protect project gross margins.
 
+---
+
+### 🎯 What I Build & Solve
+* **Autonomous Fault Triage & Field Dispatch Agents:** Combining telemetry/measurement diagnostics, GIS inventory data, and technical SOPs (RAG) to reduce Mean Time to Repair (MTTR) and avoid unnecessary field crew dispatches.
+* **Operational & Margin Copilots:** Automating work-order auditing, capex/opex tracking, and contractor certification reporting.
+* **Hybrid Data Architectures:** Integrating deterministic engineering rules (Python/SQL) with LLM reasoning (LangGraph, Structured Outputs, MCP).
+
+---
+
 <!--
 <img align="right" alt="GIF" src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" width="400" height="290" />
 -->
