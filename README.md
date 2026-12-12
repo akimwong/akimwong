@@ -9,9 +9,9 @@ Today, I focus on building **AI Agents and Data Pipelines** that help infrastruc
 
 ---
 ### 🎯 What I Build & Solve
+* **Hybrid Data Architectures:** Integrating deterministic engineering rules (Python/SQL) with LLM reasoning (LangGraph, Structured Outputs, MCP).
 * **Autonomous Fault Triage & Field Dispatch Agents:** Combining telemetry/measurement diagnostics, GIS inventory data, and technical SOPs (RAG) to reduce Mean Time to Repair (MTTR) and avoid unnecessary field crew dispatches.
 * **Operational & Margin Copilots:** Automating work-order auditing, capex/opex tracking, and contractor certification reporting.
-* **Hybrid Data Architectures:** Integrating deterministic engineering rules (Python/SQL) with LLM reasoning (LangGraph, Structured Outputs, MCP).
 
 ---
 ### 🛠️ Tech Stack & Domain Expertise
