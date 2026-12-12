@@ -19,6 +19,11 @@ Today, I focus on building **AI Agents and Data Pipelines** that help infrastruc
 * **Data & Analytics:** SQL (MySQL, PostgreSQL), MongoDB, Pandas, NumPy, Scikit-learn, R, Tableau, Git.
 * **Infrastructure & GIS:** Critical Infrastructure Maintenance (Power & Cooling), Fiber Optics (FTTH, OTDR/Optical Power Diagnostics), SmallWorld GIS, AutoCAD.
 ---
+
+### 📫 Connect with Me
+* 💼 [LinkedIn Profile](https://www.linkedin.com/) *(Actualiza aquí tu enlace directo de LinkedIn)*
+* 🌍 Based in Madrid, Spain | Open to remote consulting, technical advisory, and specialized training (English & Spanish).
+  
 <!--
 <img align="right" alt="GIF" src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" width="400" height="290" />
 -->
