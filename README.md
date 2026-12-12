@@ -1,6 +1,6 @@
 ### Hey there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
 
-Hi, my name is Carlos Wong,<br/>
+Hi, my name is Carlos Wong.<br/>
 **Senior Operations & Infrastructure Project Manager | AI Agents & Data Analytics Solutions Architect**
 
 With over 30 years of experience managing large-scale critical infrastructure, field operations, and network deployments across Tier-1 operators (Telefónica, Orange, Huawei, Lyntia), I bridge the gap between **real-world physical operations** and **autonomous AI systems**.
@@ -22,5 +22,5 @@ Today, I focus on building **AI Agents and Data Pipelines** that help infrastruc
 
 ### 📫 Connect with Me
 * 💼 [LinkedIn Profile](https://www.linkedin.com/in/carlos-wong-306baa9/)
-* 🌍 Based in Madrid, Spain | Open to remote consulting, technical advisory, and specialized training (English & Spanish).
+* 🌍 Based in Madrid, Spain | Focused on applied AI research, technical mentoring, and knowledge sharing across international infrastructure & data communities (English & Spanish).
   
