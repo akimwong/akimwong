@@ -21,6 +21,6 @@ Today, I focus on building **AI Agents and Data Pipelines** that help infrastruc
 ---
 
 ### 📫 Connect with Me
-* 💼 [LinkedIn Profile](https://www.linkedin.com/) (https://www.linkedin.com/in/carlos-wong-306baa9/)
+* 💼 [LinkedIn Profile](https://www.linkedin.com/in/carlos-wong-306baa9/)
 * 🌍 Based in Madrid, Spain | Open to remote consulting, technical advisory, and specialized training (English & Spanish).
   
