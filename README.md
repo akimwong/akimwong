@@ -1,10 +1,12 @@
 ### Hey there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
 
 Hi, my name is Carlos Wong,<br/>
-I am focused on the ways to add business value through data.
+**Senior Operations & Infrastructure Project Manager | AI Agents & Data Analytics Solutions Architect**
 
 <!--
-I am focused on the continuous developing of an [analytical mind](analytics/) with the help of data science tools, to solve business problems and to try to forecast the future. />
+With over 30 years of experience managing large-scale critical infrastructure, field operations, and network deployments across Tier-1 operators (Telefónica, Orange, Huawei, Lyntia), I bridge the gap between **real-world physical operations** and **autonomous AI systems**.
+
+Today, I focus on building **AI Agents and Data Pipelines** that help infrastructure-heavy industries (Telecom, Energy, Utilities, Data Centers) automate fault triage, optimize preventive maintenance, and protect project gross margins. />
 
 <!--
 <img align="right" alt="GIF" src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" width="400" height="290" />
